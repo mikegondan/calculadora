@@ -1,0 +1,14 @@
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/bin/Debug/net10.0/Calculadora
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/bin/Debug/net10.0/Calculadora.deps.json
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/bin/Debug/net10.0/Calculadora.runtimeconfig.json
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/bin/Debug/net10.0/Calculadora.dll
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/bin/Debug/net10.0/Calculadora.pdb
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.AssemblyInfoInputs.cache
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.AssemblyInfo.cs
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.csproj.CoreCompileInputs.cache
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.dll
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/refint/Calculadora.dll
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.pdb
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/Calculadora.genruntimeconfig.cache
+/Users/mgondan/Documents/Estudios/UE - FPGS DAW/Fundamentos de programacion/Tarea 1/Calculadora/obj/Debug/net10.0/ref/Calculadora.dll
